@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Fap Fap - Jeu de Cartes Camerounais",
+  "description": "Jeu traditionnel de levées camerounais (dérivé de l'Agram) où seul le dernier pli compte.",
+  "icons": {
+    "192": "https://api.dicebear.com/7.x/avataaars/svg?seed=FapFap"
+  },
+  "requestFramePermissions": []
+}
